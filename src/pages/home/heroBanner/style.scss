@@ -8,7 +8,7 @@
     align-items: center;
     position: relative;
     @include md {
-        height: 700px;
+        height: 320px;
     }
     .backdrop-img {
         width: 100%;
@@ -16,7 +16,7 @@
         position: absolute;
         top: 0;
         left: 0;
-        opacity: 0.5;
+        opacity: 0.9;
         overflow: hidden;
         .lazy-load-image-background {
             width: 100%;
@@ -24,7 +24,7 @@
             img {
                 width: 100%;
                 height: 100%;
-                object-fit: cover;
+                object-fit: fill;
                 object-position: center;
             }
         }
@@ -34,8 +34,8 @@
         height: 250px;
         background: linear-gradient(
             180deg,
-            rgba(4, 21, 45, 0) 0%,
-            #04152d 79.17%
+            rgba(10, 10, 10, 0) 0%,
+            #000000 79.17%
         );
         position: absolute;
         bottom: 0;
@@ -45,7 +45,7 @@
         display: flex;
         flex-direction: column;
         align-items: center;
-        color: white;
+        color: whitesmoke;
         text-align: center;
         position: relative;
         max-width: 800px;

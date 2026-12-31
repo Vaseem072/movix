@@ -25,7 +25,7 @@ const Carousel = ({ data, loading, endpoint, title }) => {
 
         const scrollAmount =
             dir === "left"
-                ? container.scrollLeft - (container.offsetWidth + 20)
+                ? container.scrollLeft - (container.offsetWidth + 0)
                 : container.scrollLeft + (container.offsetWidth + 20);
 
         container.scrollTo({
